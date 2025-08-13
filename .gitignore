@@ -1,0 +1,15 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pt
+*.pth
+*.sh
+**/.DS_Store
+
+.env
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.pytest_cache/
+qdrant_storage/
